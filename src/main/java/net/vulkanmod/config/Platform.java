@@ -61,6 +61,10 @@ public abstract class Platform {
         return "N/A";
     }
 
+    public static boolean shouldSkipWaylandPatches() {
+        return System.getProperties().containsKey("vkmod.wayland.compat.skip");
+    }
+
     public static int getActivePlat() {
         return activePlat;
     }
